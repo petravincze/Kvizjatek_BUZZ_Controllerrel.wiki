@@ -5,6 +5,6 @@ Egy kvízjátékot készítettünk, mely a következőképpen működik:
 * Raspberry Pi Zero
 * 3 db távirányító
 # Dokumentációk:
-* A játék menetéről ezen a linken olvashatsz.
+* A játék menetéről [ezen](https://github.com/petravincze/Kvizjatek_BUZZ_Controllerrel/wiki/J%C3%A1t%C3%A9k-le%C3%ADr%C3%A1sa) a linken olvashatsz.
 * Ha érdekel a játék elkészítésének a története, azt [ezen](https://github.com/petravincze/Kvizjatek_BUZZ_Controllerrel/wiki/J%C3%A1t%C3%A9k-fejleszt%C3%A9se) a linken találod
 
