@@ -4,4 +4,7 @@ Egy kvízjátékot készítettünk, mely a következőképpen működik:
 # Projekthez szüksége eszközök:
 * Raspberry Pi Zero
 * 3 db távirányító
+# Dokumentációk:
+* A játék menetéről ezen a linken olvashatsz.
+* Ha érdekel a játék elkészítésének a története, azt ezen a linken találod
 
