@@ -6,5 +6,5 @@ Egy kvízjátékot készítettünk, mely a következőképpen működik:
 * 3 db távirányító
 # Dokumentációk:
 * A játék menetéről ezen a linken olvashatsz.
-* Ha érdekel a játék elkészítésének a története, azt ezen a linken találod
+* Ha érdekel a játék elkészítésének a története, azt [ezen](https://github.com/petravincze/Kvizjatek_BUZZ_Controllerrel/wiki/J%C3%A1t%C3%A9k-fejleszt%C3%A9se) a linken találod
 
