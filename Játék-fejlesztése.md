@@ -1,4 +1,4 @@
-Fejlesztési napló: 
+# Fejlesztési napló: 
 
 ### _Október 31.:_
 * témaválasztás    
@@ -76,8 +76,9 @@ if Temakor == 1:
     print("1/2")
     print("")`
 
+### December 12.:
+* a játék elkészítése (még mindig laptopra)    
 
-
-
+A fejlesztés egyik legfontosabb része annak a ciklusnak az elkészítése, mely véletlen sorrendben írja ki a megfelelő listából a kérdéseket.
 
 
