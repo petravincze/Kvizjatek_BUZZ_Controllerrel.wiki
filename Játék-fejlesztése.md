@@ -23,14 +23,7 @@ A következő rajz alapján kapcsoltuk össze a pineket:
 ![](https://github.com/petravincze/Kvizjatek_BUZZ_Controllerrel/blob/master/Kepek/kapcsolas2.png)
 
 ### _November 26.:_
-* Raspberry Pi csatlakoztatása a számítógépünkhöz
-* Micro sd kártya előkészítése    
 
-**Probléma:**
-
-Kezdetben egy 4 GB-os memóriakártyára próbáltuk telepíteni a Raspian programot...
-
-### _December 3.:_
 * kvíz kérdéseket és válaszokat tartalmazó fájlok összeállítása
 * program tervezése    
 
@@ -74,11 +67,66 @@ if Temakor == 1:
   elif Tema == 2:
     qaList = Lista2
     print("1/2")
-    print("")`
+    print("")`    
 
-### December 12.:
+### _December 3.:_
+
 * a játék elkészítése (még mindig laptopra)    
 
-A fejlesztés egyik legfontosabb része annak a ciklusnak az elkészítése, mely véletlen sorrendben írja ki a megfelelő listából a kérdéseket.
+A fejlesztés egyik legfontosabb része annak a ciklusnak az elkészítése, mely véletlen sorrendben írja ki a megfelelő listából a kérdéseket. Először kiírja a random módon kiválasztott kérdést, majd létrehoz egy változót benne a helyes és a helytelen válaszokkal, és ezeket is összekeverve írja ki.
+
+` possible = qaItem.otherAnsw + [qaItem.corrAnsw]
+  random.shuffle(possible)`
+
+### December 17.:
+
+* a játék elkészítése távirányítókkal    
+
+A legfontosabb feladat a pinek elérése volt. Ezt a következő kóddal valósítottuk meg:
+
+`from gpiozero import Button
+button11 = Button(23)
+button12 = Button(16)
+button13 = Button(15)
+button14 = Button(14)
+button21 = Button(22)
+button22 = Button(10)
+button23 = Button(9)
+button24 = Button(11)
+button31 = Button(6)
+button32 = Button(13)
+button33 = Button(19)
+button34 = Button(26)`    
+
+Megkönnyítette a feladatunkat, hogy a gombokkal többnyire ugyanazokat a műveleteket kellett végrehajtani és ugyanazokat az értékeket kellett vizsgálni. Így elég volt egyszer megírni a kódsort, később azok módosításával dolgozhattunk tovább.
+
+`wait_for_press()
+if button11.when_pressed:
+  JatekosDb = 1
+elif button12.when_pressed:
+  JatekosDb = 2
+elif button13.when_pressed:
+  JatekosDb = 3
+else:
+  JatekosDb = 4
+
+#pause()`
+
+### Január 10.:
+
+* Raspberry Pi csatlakoztatása a számítógépünkhöz
+* Micro SD kártya előkészítése    
+
+Ahhoz, hogy működjön a Raspberry, telepítettünk egy Rasbian operációs rendszert az SD kártyára, ekkor azonban a Windows-os gép nem ismerte fel a kártyát, ahogy arra már készültünk is. Korábban több megoldást is találtunk erre a problémára.
+
+Először azt próbáltuk meg, hogy a Raspberry Pi-t micro USB kábellel csatlakoztatjuk a laptophoz. A csatlakoztatás során használt videókban szereplő lépéseket azonban hiába követtük pontosan, mégsem sikerült elérnünk, hogy a gép ne soros portként hanem hálózatként érzékelje az eszközünket. Így egy másik megoldáshoz folyamodtunk.
+
+Egy EXT2FSD driver segítségével próbáltuk elérhetővé tenni az SD kártyát. De ez sem ment olyan könnyen, hiába telepítettük újra az operációs rendszert és a programot is, nem történt előrelépés. Míg végül észrevettük, hogy a forrásként használt videóban a driver egy korábbi változatát használják, így utolsó mentsvárként kipróbáltuk azt is, és működött. 
+
+Ez a folyamat a vizsgákra való készülés miatt lassan haladt és miután készen lettünk vele, egy új problémával szembesültünk. Hiába írtuk meg már korábban a kódot úgy, hogy működjön a távirányítókkal, mivel nem tudtuk átrakni a Raspberry-re, ezért tesztelni sem tudtuk, a kollégiumban pedig nem is volt hozzá megfelelő infrastruktúránk.
+
+Így végül arra az elhatározásra jutottunk, hogy a számítógépen működő és tesztelhető kód átdolgozását mutatjuk be.
+
+
 
 
