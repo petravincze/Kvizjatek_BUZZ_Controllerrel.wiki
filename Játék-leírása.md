@@ -18,7 +18,11 @@ Ha megvan a témakör utána 2 téma közül kell dönteni:
 
 Ha ez is kész, kezdődhet a játék!
 
+Az előre létrehozott kérdésekből véletlenszerűen választva 10-et fog feltenni a program. A játékosok feladata, hogy a távirányító megfelelő gombjának megnyomásával válasszák ki a szerintük helyes választ.
 
+**Fontos!** A játékosok csak egymás után tudnak válaszolni, annak megfelelően, hogy hányas számú távirányítót fogják a kezükben. Azaz, először az 1-es távirányítót használó tud válaszolni, majd a 2-es végül a 3-as.
+
+A program minden egyes helyes válasz esetén 1 pontot ad az adott játékosnak, majd a végén kiírja, hogy ki, hány pontot szerzett.
 
 
 # Távirányító használata:
